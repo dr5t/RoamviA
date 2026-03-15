@@ -1,0 +1,50 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.4">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Helvetica Light'}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Helvetica Light'; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1"># RoamviA - Product Requirements Document (PRD)</p>
+<p class="p2"><br></p>
+<p class="p1">## 1. Product Overview</p>
+<p class="p1">RoamviA is a comprehensive, intelligent travel companion application designed to ensure traveler safety, streamline itinerary planning, and foster a community of explorers. It leverages real-time tracking, an AI-powered travel assistant, and an intuitive UI to provide peace of mind and convenience for tourists navigating unfamiliar territories.</p>
+<p class="p2"><br></p>
+<p class="p1">## 2. Target Audience</p>
+<p class="p1">- Solo Travelers seeking enhanced personal security.</p>
+<p class="p1">- Group Tourists coordinating complex itineraries.</p>
+<p class="p1">- Adventurers exploring off-the-grid destinations requiring offline functionality.</p>
+<p class="p2"><br></p>
+<p class="p1">## 3. Core Features</p>
+<p class="p2"><br></p>
+<p class="p1">### 3.1 Emergency SOS System (Priority: High)</p>
+<p class="p1">- **Instant Activation**: 3-second long-press on a dedicated floating dashboard button.</p>
+<p class="p1">- **Hardware Trigger**: Listeners for 3 rapid physical device shakes.</p>
+<p class="p1">- **Data Dispatch**: Automatically aggregates GPS coordinates, battery status, timestamp, device identifier, and trip details.</p>
+<p class="p1">- **Offline Fallback**: Submits payloads via local SMS gateways when HTTP sockets fail.</p>
+<p class="p1">- **Fake Alert Prevention**: Swipe-to-cancel sliders with immediate visual feedback.</p>
+<p class="p2"><br></p>
+<p class="p1">### 3.2 Proactive Protection &amp; Guardian Mode (Priority: High)</p>
+<p class="p1">- **Safety Timer**: Countdown timer (15, 30, 60 minutes) that auto-triggers the SOS payload if not dismissed by the user.</p>
+<p class="p1">- **Travel Guardian Mode**: Background continuous tracking logic.</p>
+<p class="p1"><span class="Apple-converted-space">  </span>- *Route Deviation*: Identifies sudden anomalies in coordinate paths.</p>
+<p class="p1"><span class="Apple-converted-space">  </span>- *Unexpected Stop Detection*: Monitors for prolonged periods of static GPS data while traversing a route.</p>
+<p class="p1">- **Refuge Routing**: Displays the nearest Police Stations, Hospitals, and Hotels during an active SOS state.</p>
+<p class="p2"><br></p>
+<p class="p1">### 3.3 Itinerary &amp; Trip Planning (Priority: Medium)</p>
+<p class="p1">- **Dynamic Dashboard**: Centralized view for Upcoming Journeys, Saved Trips, and Itinerary generation.</p>
+<p class="p1">- **AI Integration**: AI-suggested POIs and intelligent packing lists based on destination tracking.</p>
+<p class="p2"><br></p>
+<p class="p1">## 4. Technical Constraints &amp; Security</p>
+<p class="p1">- Strict compliance with Location Permissions (Foreground &amp; Background).</p>
+<p class="p1">- Must function minimally without an active data connection.</p>
+<p class="p1">- Payload transit must be secure.</p>
+</body>
+</html>
